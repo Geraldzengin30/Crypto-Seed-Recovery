@@ -265,8 +265,8 @@ Addresses:
 ### Installation
 
 ```bash
-git clone https://github.com/user/Seed-Wallet-Restoration.git
-cd Seed-Wallet-Restoration
+git clone https://github.com/Geraldzengin30/Crypto-Seed-Recovery.git
+cd Crypto-Seed-Recovery
 ```
 
 **Windows:**
