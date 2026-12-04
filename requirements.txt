@@ -1,5 +1,5 @@
 rich>=13.0.0
-cryptography>=41.0.0
+cryptography>=50.0.2
 psutil>=5.9.0
 pycryptodome>=3.19.0
 requests>=2.31.0
